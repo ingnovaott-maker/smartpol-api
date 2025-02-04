@@ -35,6 +35,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsInJvbGUiO
 //obtener departamentos
 GET https://smartpol-4605a3e3849e.herokuapp.com/departaments
 content-type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwicm9sZSI6IlBST1BJRVRBUklPIiwiY2FtcGFpZ25JZCI6bnVsbCwiaWF0IjoxNzI2ODg1MTg4LCJleHAiOjE3MjY5NzE1ODh9.yD4Z797NtpG-qVBuVCXmAXWdwKfJTryqEMd62dLtqko
 
 ###
 //obtener municipios
@@ -67,8 +68,8 @@ POST https://smartpol-4605a3e3849e.herokuapp.com/auth/login
 content-type: application/json
 
 {
-	"username": "1101365487",
-	"password": "1101365487"
+	"username": "71385323",
+	"password": "71385323"
 }
 
 ###

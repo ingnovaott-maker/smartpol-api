@@ -2,10 +2,12 @@
   "name": "smartpol",
   "version": "1.0.0",
   "description": "",
-  "main": "app.js",
+  "main": "app/app.js",
   "type": "module",
   "scripts": {
-    "start": "node app.js",
+    "build": "babel app --out-dir build",
+    "start": "node build/app.js",
+    "dev": "node app/app.js",
     "test": "npx jest",
     "migrate:up": "npx sequelize-cli db:migrate",
     "migrate:undo": "npx sequelize-cli db:migrate:undo:all",
@@ -36,6 +38,7 @@
     "sequelize-cli": "6.6.1"
   },
   "devDependencies": {
+    "@babel/cli": "^7.26.4",
     "@babel/core": "^7.23.2",
     "@babel/preset-env": "^7.23.2",
     "@babel/register": "^7.22.15",
